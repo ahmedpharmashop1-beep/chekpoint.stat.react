@@ -1,0 +1,13 @@
+.app {
+  padding: 24px;
+  font-family: Arial, sans-serif;
+}
+
+.btn {
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+.hint {
+  margin-top: 16px;
+}
